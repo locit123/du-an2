@@ -618,7 +618,7 @@ a {
     top: 3px;
 }
 
-.our-blog .rows .desc {
+.our-blog .rows .desc a {
     margin-top: 20px;
     font-weight: 600;
     font-size: 1.6rem;
